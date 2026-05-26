@@ -1,0 +1,8 @@
+
+> nextn@0.1.0 genkit:dev
+> genkit start -- tsx src/ai/dev.ts
+
+Indexed 0 traces in 1ms in C:\Users\Admin\Desktop\POCKET DOCTOR\pocket doctor\.genkit\traces_idx
+Telemetry API running on http://localhost:4033
+[32m[1mProject root:[22m[39m C:\Users\Admin\Desktop\POCKET DOCTOR\pocket doctor
+[32m[1mGenkit Developer UI:[22m[39m http://localhost:4000

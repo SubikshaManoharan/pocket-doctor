@@ -1,0 +1,111 @@
+
+> nextn@0.1.0 dev
+> next dev --turbopack -p 9002
+
+   ▲ Next.js 15.3.3 (Turbopack)
+   - Local:        http://localhost:9002
+   - Network:      http://10.208.167.234:9002
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.2s
+ GET / 200 in 9775ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1821ms
+ GET /favicon.ico 200 in 2069ms
+ GET /api/users 200 in 3848ms
+ GET /api/patients 200 in 4021ms
+ GET / 200 in 624ms
+ GET /api/patients 200 in 566ms
+ GET /api/users 200 in 738ms
+ GET /favicon.ico 200 in 895ms
+ GET / 200 in 789ms
+ GET /api/users 200 in 588ms
+ GET /api/patients 200 in 651ms
+ GET /favicon.ico 200 in 841ms
+ ✓ Compiled in 618ms
+ GET / 200 in 1433ms
+ GET /api/patients 200 in 624ms
+ GET /api/users 200 in 641ms
+ GET /favicon.ico 200 in 786ms
+ ○ Compiling /api/doctors ...
+ GET /api/patients 200 in 594ms
+ GET /api/users 200 in 655ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 787ms
+ GET /api/patients 200 in 548ms
+ GET /api/users 200 in 543ms
+ ✓ Compiled /api/doctors in 1365ms
+ GET /api/doctors 200 in 1861ms
+ GET /api/doctors 200 in 571ms
+ ○ Compiling /guide ...
+ ✓ Compiled /guide in 7.5s
+ GET /guide 200 in 9525ms
+ GET /guide 200 in 637ms
+ GET /guide 200 in 613ms
+ ○ Compiling /scanner ...
+ ✓ Compiled /scanner in 4.9s
+ GET /scanner 200 in 5245ms
+ ○ Compiling /assistant ...
+ ✓ Compiled /assistant in 4.8s
+ GET /assistant 200 in 5132ms
+ ⨯ Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent: [403 Forbidden] Your API key was reported as leaked. Please use another API key.
+    at async (src\ai\flows\medication-assistant.ts:58:21)
+  56 |   },
+  57 |   async input => {
+> 58 |     const {output} = await prompt(input);
+     |                     ^
+  59 |     return output!;
+  60 |   }
+  61 | ); {
+  status: 403,
+  statusText: 'Forbidden',
+  errorDetails: undefined,
+  traceId: '3b64132f575f14dc94ce466e38f709f6',
+  ignoreFailedSpan: true,
+  digest: '4082862784'
+}
+ POST /assistant 500 in 3379ms
+ ⨯ Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent: [403 Forbidden] Your API key was reported as leaked. Please use another API key.
+    at async (src\ai\flows\medication-assistant.ts:58:21)
+  56 |   },
+  57 |   async input => {
+> 58 |     const {output} = await prompt(input);
+     |                     ^
+  59 |     return output!;
+  60 |   }
+  61 | ); {
+  status: 403,
+  statusText: 'Forbidden',
+  errorDetails: undefined,
+  traceId: 'affd9a6a85349be65743befbcd243a3e',
+  ignoreFailedSpan: true,
+  digest: '4082862784'
+}
+ POST /assistant 500 in 2065ms
+ ✓ Compiled in 435ms
+ ✓ Compiled /assistant in 378ms
+ GET /assistant 200 in 1014ms
+ GET /assistant 200 in 884ms
+ GET /api/users 200 in 523ms
+ GET /api/patients 200 in 550ms
+ GET /favicon.ico 200 in 731ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 577ms
+ POST /assistant 200 in 1575ms
+ POST /assistant 200 in 1371ms
+ POST /assistant 200 in 1407ms
+ POST /assistant 200 in 1863ms
+ POST /assistant 200 in 1974ms
+   Reload env: .env
+ GET /assistant 200 in 901ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 722ms
+ GET /assistant 200 in 872ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 667ms
+ GET /assistant 200 in 1129ms
+ GET /favicon.ico 200 in 817ms
+ GET /api/patients 200 in 804ms
+ GET /api/users 200 in 817ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 690ms
+ POST /assistant 200 in 4038ms
+ POST /assistant 200 in 3743ms
